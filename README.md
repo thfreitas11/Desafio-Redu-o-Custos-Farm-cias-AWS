@@ -6,7 +6,7 @@ Empresa: Abstergo Industries<br>
 Responsável: Thiago Freitas
 
 ## Introdução
-Este relatório apresenta o processo de implementação de soluções AWS na Farmácia Vida Saudável, conduzido por Thiago Freitas. O principal objetivo foi selecionar três ferramentas da AWS com alto potencial de reduzir custos operacionais, automatizar tarefas manuais e garantir maior segurança e eficiência nas operações. A aplicação dessas soluções visa a modernização da infraestrutura da farmácia, contribuindo para maior agilidade nos serviços e melhor atendimento ao cliente.
+Este relatório apresenta o processo de implementação de soluções AWS na Farmácia Abstergo, conduzido por Thiago Freitas. O principal objetivo foi selecionar três ferramentas da AWS com alto potencial de reduzir custos operacionais, automatizar tarefas manuais e garantir maior segurança e eficiência nas operações. A aplicação dessas soluções visa a modernização da infraestrutura da farmácia, contribuindo para maior agilidade nos serviços e melhor atendimento ao cliente.
 
 ## Descrição do Projeto
 O projeto foi dividido em três etapas principais, cada uma correspondendo à implementação de um serviço AWS estratégico para otimização de recursos. A seguir, são descritas as etapas do projeto:
@@ -44,7 +44,7 @@ Com isso, eliminou-se a necessidade de gerenciamento manual de backups, e garant
 
 
 ## Conclusão
-A implementação das ferramentas AWS na Farmácia Vida Saudável proporcionou ganhos diretos em eficiência operacional e redução de custos. A automação com Lambda eliminou tarefas manuais, o RDS garantiu estabilidade e escalabilidade no banco de dados, e o AWS Backup trouxe mais segurança com gestão automatizada de cópias de segurança.
+A implementação das ferramentas AWS na Farmácia Abstergo proporcionou ganhos diretos em eficiência operacional e redução de custos. A automação com Lambda eliminou tarefas manuais, o RDS garantiu estabilidade e escalabilidade no banco de dados, e o AWS Backup trouxe mais segurança com gestão automatizada de cópias de segurança.
 Recomenda-se a continuidade no uso dessas soluções e a avaliação de novas tecnologias AWS, como monitoramento com Amazon CloudWatch e entrega de conteúdo com Amazon CloudFront, para futuras melhorias.
 
 
